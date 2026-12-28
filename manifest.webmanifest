@@ -6,8 +6,8 @@
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#1746c4",
- "theme_color": "#1746c4",
+ "background_color": "#06363d",
+ "theme_color": "#06363d",
  "description": "Revisão de motor, injeção, ignição, direção e suspensão",
  "icons": [
   {
